@@ -1,0 +1,40 @@
+{
+  "_description": "Example multi-fund config. Copy this to a 'funds.json' in your run directory and edit. The skill's recurring/multi-fund workflow (not yet built) will iterate this list, pull each fund's most recent 13F-HR, and write per-fund xlsx files to a runs/{YYYY-Qn}/ subdirectory. See the 'Multi-fund / recurring runs' section of SKILL.md.",
+
+  "funds": [
+    {
+      "name": "Viking Global Investors LP",
+      "cik": "0001103804",
+      "alias": "viking",
+      "notes": "Andreas Halvorsen. Tiger Cub. Long-biased equity hedge fund."
+    },
+    {
+      "name": "Tiger Global Management LLC",
+      "cik": "0001167483",
+      "alias": "tiger",
+      "notes": "Chase Coleman. Public + private crossover."
+    },
+    {
+      "name": "Coatue Management LLC",
+      "cik": "0001135730",
+      "alias": "coatue",
+      "notes": "Philippe Laffont. Tech-focused."
+    },
+    {
+      "name": "Pershing Square Capital Management",
+      "cik": "0001336528",
+      "alias": "pershing",
+      "notes": "Bill Ackman. Concentrated activist book."
+    },
+    {
+      "name": "Berkshire Hathaway Inc",
+      "cik": "0001067983",
+      "alias": "berkshire",
+      "notes": "Warren Buffett. Concentrated long-only."
+    }
+  ],
+
+  "output_dir": "./runs",
+  "compare_to_prior_quarter": true,
+  "include_ticker_lookup": false
+}

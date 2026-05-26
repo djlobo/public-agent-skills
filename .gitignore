@@ -1,0 +1,25 @@
+# Skill run outputs (typically per-fund/per-quarter result files)
+*/runs/*
+!*/runs/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Excel temp files
+~$*.xlsx
+~$*.xlsm
+
+# Claude / agent transient state
+.claude/
+.cowork/
